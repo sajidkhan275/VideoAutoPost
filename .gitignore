@@ -1,0 +1,45 @@
+# =========================
+# VideoAutoPost .gitignore
+# =========================
+
+# Build outputs
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.nupkg.sha512
+packages/
+.nuget/
+
+# Configuration with secrets - DO NOT commit real tokens
+appsettings.json
+appsettings.Development.json
+
+# Example config (safe to commit - no real secrets)
+!appsettings.example.json
+
+# Video URL file (auto-generated, contains your GitHub URLs)
+videos.txt
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+Thumbs.db
+.DS_Store
