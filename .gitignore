@@ -24,16 +24,6 @@ obj/
 packages/
 .nuget/
 
-# Configuration with secrets - DO NOT commit real tokens
-appsettings.json
-appsettings.Development.json
-
-# Example config (safe to commit - no real secrets)
-!appsettings.example.json
-
-# Video URL file (auto-generated, contains your GitHub URLs)
-videos.txt
-
 # Logs
 *.log
 logs/
